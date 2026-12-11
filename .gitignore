@@ -10,3 +10,4 @@ i18n/
 .blender_dev/
 .pytest_cache/
 .env
+.codebuddy/marketplace
